@@ -1,0 +1,27 @@
+res://scenes/areas/area_1.tscn::2b63ef27eb8d7c52c0145eacf4c49a86::1749913845::res://.godot/exported/133200997/export-ff276ec1b8f8f400a171d91dac925c56-area_1.scn
+res://scenes/areas/area_2.tscn::91a8854e1f0414e1508a8bba7e5d2b61::1749913845::res://.godot/exported/133200997/export-d209fc6ee1b3ec8e95bcb59cb204ef4f-area_2.scn
+res://scenes/areas/area_3.tscn::02d82fbee36d44d2b032cd7f624b9432::1749913845::res://.godot/exported/133200997/export-78ae5ad6df6ef5ad5968914ebb07429e-area_3.scn
+res://scenes/areas/area_4.tscn::2d5771b48e699a0d03d0d03c72334d5d::1749913845::res://.godot/exported/133200997/export-c6c13ef48443ea852174335c56d10c70-area_4.scn
+res://scenes/areas/area_5.tscn::0613256d4ad2eb0b0d567769b55a7a76::1749913845::res://.godot/exported/133200997/export-6f67c7bb750ae2445ab03cee5a061ef0-area_5.scn
+res://scenes/areas functionality/area_exit.tscn::c7eb3a8f8f0d7f68246707b88575ebae::1749913845::res://.godot/exported/133200997/export-0369558a8b3dc7eaf279214bb1a006a5-area_exit.scn
+res://scenes/areas functionality/area_template.tscn::4db9202426be4d38af2b902fc31f4a03::1749913845::res://.godot/exported/133200997/export-741aaaa7f1ab617af5ed0f7ff6823637-area_template.scn
+res://scenes/coin.tscn::5df8f3a3811a6f9349105395969de398::1749913846::res://.godot/exported/133200997/export-96b2131180b71dd158e52c5527d22dd4-coin.scn
+res://scenes/enemy.tscn::3d014ad63031d78533f03146e5cd4a08::1749913846::res://.godot/exported/133200997/export-a930820ec0ab16db6719aff4daa500f9-enemy.scn
+res://scenes/killzone.tscn::bf259cda182af46f80727a8dacd15fe3::1749913846::res://.godot/exported/133200997/export-494bf1445653c44a49a39c8f8b1ce8d0-killzone.scn
+res://scenes/obstacle.tscn::6861c237e35b2cc9710d304427551311::1749913846::res://.godot/exported/133200997/export-4d229fce99bc30f190803dcf0c53b994-obstacle.scn
+res://scenes/player.tscn::0d2ca386904ad59b858c5d19b0c293f4::1748288767::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://default_bus_layout.tres::ed68286651deeeee6e48104f630581a5::1748009894::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
+res://scenes/game_manager.tscn::50ce75a613f6cc74661fd2907390f34f::1749913846::res://.godot/exported/133200997/export-18773aed85e32f6f60d8a5aa586802e3-game_manager.scn
+res://scenes/main_menu.tscn::482de48e06d6f6eba267b529b18a7b87::1749913845::res://.godot/exported/133200997/export-ea5c6ad4629af728dc514cefde332394-main_menu.scn
+res://scenes/pause_menu.tscn::5485a1d0c88da707e9dbd94368e548ac::1749913845::res://.godot/exported/133200997/export-ca2c2284eb591e72162d67219a0d2f87-pause_menu.scn
+res://scenes/speedrun_timer.tscn::b01989f0fbced00287f75b09aa46dbfc::1749913845::res://.godot/exported/133200997/export-e676ecfd6b778f1572008b297f96f115-speedrun_timer.scn
+res://scenes/spring.tscn::09cd63c1108404a11febd91339ea2ff9::1749913845::res://.godot/exported/133200997/export-4a385b4ac1262e2fd91a93b9626fb527-spring.scn
+res://scenes/areas/area_6.tscn::99b795a3260201ba276a2c3072e9ea64::1749913845::res://.godot/exported/133200997/export-77a430d6a255a81a0609565b718dbccc-area_6.scn
+res://scenes/checkpoint.tscn::30a36c26f29028fc34939e65e643e6db::1749913846::res://.godot/exported/133200997/export-482b6a8501cb9cd5cb5e89d8c0a2c549-checkpoint.scn
+res://scenes/fade_transition.tscn::fba83e214fdf34e03ce2d98947407999::1749913846::res://.godot/exported/133200997/export-43e838db366cfe5b65b7d180f6f1a6c1-fade_transition.scn
+res://scenes/ghost.tscn::1f5fe27ebd97a3f96fb0e82932c93e98::1749913846::res://.godot/exported/133200997/export-65cbcc13646c1e4076f42f452d857846-ghost.scn
+res://scenes/office_platform.tscn::c450b7936b89e19e816f00b443b4b454::1749913845::res://.godot/exported/133200997/export-4f57629a816b6c94dfc2e93da9176b6a-office_platform.scn
+res://scenes/rooftop_platform.tscn::1bb8faa6fa4af2a4657b5da0c32640b6::1749913845::res://.godot/exported/133200997/export-f92d2f305356b5ec93f23ad3cab54ff9-rooftop_platform.scn
+res://scenes/title_screen.tscn::3a25fee6925f1bbc54ea490af4009dca::1749905795::res://.godot/exported/133200997/export-c315eff7b5f8a8ce1d6c4c72650ddc19-title_screen.scn
+res://scenes/cutscenes/cutscene_1.tscn::ffb86027843011cadc87a2a055138f6e::1749905795::res://.godot/exported/133200997/export-45d7e33215587704b694d2b3121d97be-cutscene_1.scn
+res://scenes/cutscenes/cutscene_2.tscn::d4a7263a42e823bfb5a57f5056b4c5d7::1749905795::res://.godot/exported/133200997/export-1d3b3ad4e58b8b9d756d0ddce1514ba0-cutscene_2.scn

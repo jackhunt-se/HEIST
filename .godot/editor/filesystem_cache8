@@ -1,0 +1,89 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1747929322
+default_bus_layout.tres::AudioBusLayout::9204556506906431467::1747742381::0::1::::<><>::
+export_presets.cfg::TextFile::-1::1747829245::0::1::::<><>::
+::res://assets/::1747910869
+::res://assets/background/::1747919356
+Parallax-Back-Background.png::CompressedTexture2D::4100448071957421926::1747919314::1747919314::1::::<><>::
+Parallax-Background.png::CompressedTexture2D::6134570145316922824::1747919331::1747919331::1::::<><>::
+Parallax-Fore-foreground.png::CompressedTexture2D::7890251259302626375::1747919337::1747919337::1::::<><>::
+Parallax-Foreground.png::CompressedTexture2D::2072513440455142328::1747919346::1747919347::1::::<><>::
+Parallax-Midground.png::CompressedTexture2D::3334064046916343657::1747919356::1747919356::1::::<><>::
+Title_Screen_Day.jpeg::CompressedTexture2D::6239628111767418229::1747857648::1747910908::1::::<><>::
+Title_Screen_Night.jpeg::CompressedTexture2D::5472113837763895483::1747857664::1747910889::1::::<><>::
+::res://assets/fonts/::1747727938
+CrimesceneAfterimage.ttf::FontFile::3937454547893670781::1747727937::1747727938::1::::<><>::
+PixelOperator8-Bold.ttf::FontFile::3777780429133371393::1727438437::1727438437::1::::<><>::
+PixelOperator8.ttf::FontFile::2782479257310869567::1727438437::1727438437::1::::<><>::
+::res://assets/music/::1747748513
+HEIST! - MM TRACK.mp3::AudioStreamMP3::8768574674305265426::1743269628::1747748513::1::::<><>::
+HEIST! - SOMETHING.mp3::AudioStreamMP3::2214312534323467663::1747748504::1747748511::1::::<><>::
+::res://assets/sounds/::1747921826
+coin.wav::AudioStreamWAV::293963836059713888::1727438437::1727438437::1::::<><>::
+run.wav::AudioStreamWAV::7816008591939848839::1747921795::1747921810::1::::<><>::
+ui-move.wav::AudioStreamWAV::8877917187201737578::1747921324::1747921341::1::::<><>::
+ui-select.wav::AudioStreamWAV::2179633441874776351::1747921474::1747921482::1::::<><>::
+::res://assets/sprites/::1747928184
+tileset_architecture.png::CompressedTexture2D::2575946373739005440::1746293041::1746293041::1::::<><>::
+tileset_elevator.png::CompressedTexture2D::5613338557323152488::1743285110::1743285111::1::::<><>::
+tileset_objects.png::CompressedTexture2D::723064024484243585::1743285117::1743285117::1::::<><>::
+::res://assets/sprites/player/::1747928164
+Dante_Spritesheet.png::CompressedTexture2D::5128470077100790912::1747408220::1747928162::1::::<><>::
+Ghost_Dante.png::CompressedTexture2D::5143372450852673784::1747846320::1747928164::1::::<><>::
+::res://assets/sprites/tileset/::1747928180
+Office_autoterrain.png::CompressedTexture2D::8613484335661565556::1747820631::1747928167::1::::<><>::
+Office_Window.png::CompressedTexture2D::5220574155498335247::1747755168::1747928173::1::::<><>::
+Rooftops_autoterrain.png::CompressedTexture2D::8182353058143104439::1747740103::1747928175::1::::<><>::
+Spikes_Metal.png::CompressedTexture2D::1801985739265286078::1747231182::1747928180::1::::<><>::
+::res://assets/sprites/world/::1747928184
+coin.png::CompressedTexture2D::6128935430895261152::1727438437::1747928159::1::::<><>::
+coin_singular.png::CompressedTexture2D::2203232352152024333::1747763119::1747928161::1::::<><>::
+Office_Platform.png::CompressedTexture2D::5740193455812510999::1747928125::1747928172::1::::<><>::
+Rooftops_Platform.png::CompressedTexture2D::5609329523016330342::1747928125::1747928178::1::::<><>::
+spring-sheet.png::CompressedTexture2D::2967864051562413859::1747817600::1747928184::1::::<><>::
+::res://HEIST! - Exports/::1747829541
+::res://HEIST! - Exports/Version-1/::1747829847
+::res://HEIST! - Exports/Version-2/::1747829244
+::res://scenes/::1747929321
+coin.tscn::PackedScene::5318488642382365666::1747928159::0::1::::<><>::res://scripts/coin.gd<>uid://ctk5w213v8uqy::::res://assets/sprites/world/coin.png<>uid://egnsn5ocnilc::::res://assets/sounds/coin.wav
+enemy.tscn::PackedScene::7143386442813833033::1743447729::0::1::::<><>::res://scripts/enemy.gd<>uid://crr1rhdbbhb3x::::res://scenes/killzone.tscn<>uid://kki02hsiyj58::::res://assets/sprites/tileset_objects.png
+fade_transition.tscn::PackedScene::581557735138031140::1747923535::0::1::::<><>::
+game_manager.tscn::PackedScene::1455046472535401546::1747819015::0::1::::<><>::res://scripts/game_manager.gd
+ghost.tscn::PackedScene::3568287344370855791::1747923535::0::1::::<><>::res://scripts/ghost.gd
+killzone.tscn::PackedScene::6002755503704993403::1747850749::0::1::::<><>::res://scripts/killzone.gd
+main_menu.tscn::PackedScene::1533161479251511545::1747923535::0::1::::<><>::uid://bt28qyo300sof::::res://assets/fonts/PixelOperator8-Bold.ttf<>res://scripts/main_menu.gd<>uid://cj7y6eh0s2irb::::res://assets/background/Title_Screen_Night.jpeg<>uid://ijyf2ujl4mb1::::res://scenes/fade_transition.tscn
+obstacle.tscn::PackedScene::677307849884829121::1743447729::0::1::::<><>::uid://crr1rhdbbhb3x::::res://scenes/killzone.tscn
+pause_menu.tscn::PackedScene::4464594093444215830::1747914637::0::1::::<><>::res://scripts/pause_menu.gd<>uid://bt28qyo300sof::::res://assets/fonts/PixelOperator8-Bold.ttf
+player.tscn::PackedScene::3922538844840393739::1747929220::0::1::::<><>::res://scripts/player.gd<>uid://cfcjfg0h0fr0s::::res://assets/sprites/player/Dante_Spritesheet.png
+office_platform.tscn::PackedScene::4832944763935407930::1747929336::0::1::::<><>::uid://cl6g3qnncpask::::res://assets/sprites/world/Rooftops_Platform.png
+rooftop_platform.tscn::PackedScene::4642649079490061115::1747929220::0::1::::<><>::uid://cl6g3qnncpask::::res://assets/sprites/world/Rooftops_Platform.png
+speedrun_timer.tscn::PackedScene::1456888992364597067::1747850749::0::1::::<><>::res://scripts/speedrun_timer.gd<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf
+spring.tscn::PackedScene::2502017806919679631::1747928184::0::1::::<><>::res://scripts/spring.gd<>uid://bijwj1e1suxjv::::res://assets/sprites/world/spring-sheet.png
+title_screen.tscn::PackedScene::2172891308396758069::1747923535::0::1::::<><>::res://scripts/title_screen.gd<>uid://cu5r07p424dk4::::res://assets/background/Title_Screen_Day.jpeg<>uid://ijyf2ujl4mb1::::res://scenes/fade_transition.tscn<>uid://bt28qyo300sof::::res://assets/fonts/PixelOperator8-Bold.ttf<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf
+::res://scenes/areas/::1747929321
+area_1.tscn::PackedScene::2813447254687907431::1747910621::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf
+area_2.tscn::PackedScene::514976776604979862::1747850749::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf<>uid://crr1rhdbbhb3x::::res://scenes/killzone.tscn
+area_3.tscn::PackedScene::1940950239941772806::1747850749::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf
+area_4.tscn::PackedScene::5130808929800593055::1747850749::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://bfv4a6ba0bo6r::::res://assets/fonts/PixelOperator8.ttf
+area_5.tscn::PackedScene::6319336127874167104::1747929220::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://ch1ky36i2rxly::::res://scenes/coin.tscn<>uid://crr1rhdbbhb3x::::res://scenes/killzone.tscn<>uid://bbv84rdjvkm76::::res://scenes/spring.tscn
+area_6.tscn::PackedScene::6441908512343029467::1747929321::0::1::::<><>::uid://ds803jfe7nxys::::res://scenes/areas functionality/area_template.tscn<>uid://byoj1spe8b3a5::::res://assets/background/Parallax-Back-Background.png<>uid://ctnvqd7661n41::::res://assets/background/Parallax-Background.png<>uid://bnrbsvgmqysvx::::res://assets/background/Parallax-Midground.png<>uid://4r681ten2b3u::::res://assets/background/Parallax-Foreground.png<>uid://dkodjx80in3l0::::res://assets/background/Parallax-Fore-foreground.png<>uid://b7e60tmfx2td8::::res://scenes/rooftop_platform.tscn<>uid://bbv84rdjvkm76::::res://scenes/spring.tscn
+::res://scenes/areas functionality/::1747929220
+area_exit.tscn::PackedScene::573859979867447546::1743447729::0::1::::<><>::uid://cl8e4paeghxdo::::res://assets/sprites/tileset_elevator.png<>res://scripts/area_exit.gd
+area_template.tscn::PackedScene::8492354110155573574::1747929220::0::1::::<><>::uid://bcx2pwisrm2c7::::res://assets/sprites/tileset_architecture.png<>uid://duyo3f227dex5::::res://assets/sprites/tileset/Office_autoterrain.png<>uid://dotufojqqwdjj::::res://assets/sprites/tileset/Rooftops_autoterrain.png<>uid://cl8e4paeghxdo::::res://assets/sprites/tileset_elevator.png<>uid://kki02hsiyj58::::res://assets/sprites/tileset_objects.png<>uid://if8ni4ul77pm::::res://scenes/areas functionality/area_exit.tscn<>uid://bv5dv21084uxv::::res://scenes/player.tscn<>uid://crr1rhdbbhb3x::::res://scenes/killzone.tscn<>uid://0w5pa1tebsve::::res://assets/sprites/tileset/Spikes_Metal.png<>uid://cgm5dghctnh0j::::res://assets/sprites/tileset/Office_Window.png
+::res://scripts/::1747923534
+area_exit.gd::GDScript::-1::1747682014::0::1::::<>Area2D<>::
+coin.gd::GDScript::-1::1747764119::0::1::::<>Area2D<>::
+enemy.gd::GDScript::-1::1727438437::0::1::::<>Node2D<>::
+game_manager.gd::GDScript::-1::1747923534::0::1::::<>Node<>::
+ghost.gd::GDScript::-1::1747857076::0::1::::<>Node2D<>::
+killzone.gd::GDScript::-1::1747764072::0::1::::<>Area2D<>::
+main_menu.gd::GDScript::-1::1747922944::0::1::::<>Control<>::
+pause_menu.gd::GDScript::-1::1747820420::0::1::::<>Control<>::
+player.gd::GDScript::-1::1747857245::0::1::::PlayerController<>CharacterBody2D<>::
+speedrun_timer.gd::GDScript::-1::1747735102::0::1::::<>CanvasLayer<>::
+spring.gd::GDScript::-1::1747818699::0::1::::<>Area2D<>::
+title_screen.gd::GDScript::-1::1747860774::0::1::::<>Control<>::
+::res://web-export/::1747828929
+index.apple-touch-icon.png::CompressedTexture2D::8362809705818503696::1747828782::1747828929::1::::<><>::
+index.icon.png::CompressedTexture2D::7018335628605700457::1747828782::1747828929::1::::<><>::
+index.png::CompressedTexture2D::8680055843868187460::1747828782::1747828929::1::::<><>::
