@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://jwdfqq8lv2ob"]
+
+[ext_resource type="PackedScene" uid="uid://crr1rhdbbhb3x" path="res://scenes/killzone.tscn" id="3_ue83p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e0x73"]
+size = Vector2(5, 5)
+
+[node name="Obstacle" type="Node2D"]
+
+[node name="Killzone" parent="." instance=ExtResource("3_ue83p")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+shape = SubResource("RectangleShape2D_e0x73")

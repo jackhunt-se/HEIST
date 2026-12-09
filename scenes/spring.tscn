@@ -1,0 +1,79 @@
+[gd_scene load_steps=7 format=3 uid="uid://bbv84rdjvkm76"]
+
+[ext_resource type="Script" uid="uid://dhjqgnixfrq7s" path="res://scripts/spring.gd" id="1_3irif"]
+[ext_resource type="Texture2D" uid="uid://bijwj1e1suxjv" path="res://assets/sprites/world/spring-sheet.png" id="2_tcaqd"]
+
+[sub_resource type="Animation" id="Animation_8eyuk"]
+resource_name = "Idle"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_i3ino"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_sh25d"]
+resource_name = "Spring"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [2, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wwsdn"]
+_data = {
+&"Idle": SubResource("Animation_8eyuk"),
+&"RESET": SubResource("Animation_i3ino"),
+&"Spring": SubResource("Animation_sh25d")
+}
+
+[node name="Spring" type="Area2D"]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_3irif")
+spring_power = 560
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_tcaqd")
+hframes = 8
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(0, 8)
+polygon = PackedVector2Array(-14, 4, -15, 5, -15, 8, 15, 8, 15, 5, 14, 4)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_wwsdn")
+}
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

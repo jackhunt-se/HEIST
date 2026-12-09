@@ -1,0 +1,275 @@
+[gd_scene load_steps=6 format=3 uid="uid://b4uxhhtq0xcw1"]
+
+[ext_resource type="Script" uid="uid://bjpj5mgjh6ngf" path="res://scripts/pause_menu.gd" id="1_qotk2"]
+[ext_resource type="FontFile" uid="uid://bt28qyo300sof" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="3_77qai"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5qqms"]
+bg_color = Color(0.57, 0.57, 0.57, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iurqw"]
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67eh2"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.5)
+
+[node name="PauseMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qotk2")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18, 0.18, 0.18, 0.396078)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -276.5
+offset_top = 177.0
+offset_right = 278.5
+offset_bottom = 257.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 80
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="MainContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -168.0
+offset_top = -99.5
+offset_right = 168.0
+offset_bottom = 255.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 25
+
+[node name="ResumeButton" type="Button" parent="MainContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Resume"
+
+[node name="RetryButton" type="Button" parent="MainContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Retry"
+
+[node name="SettingsButton" type="Button" parent="MainContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="MainContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Quit"
+
+[node name="SettingsContainer" type="VBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -168.0
+offset_top = -99.0
+offset_right = 168.0
+offset_bottom = 307.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 25
+
+[node name="FullscreenButton" type="CheckBox" parent="SettingsContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Fullscreen"
+
+[node name="MainVolSlider" type="HSlider" parent="SettingsContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = -60.0
+max_value = 10.0
+step = 3.5
+
+[node name="Label" type="Label" parent="SettingsContainer/MainVolSlider"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.5
+offset_top = -71.0
+offset_right = 128.5
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 25
+text = "Main Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicVolSlider" type="HSlider" parent="SettingsContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = -60.0
+max_value = 10.0
+step = 3.5
+
+[node name="Label" type="Label" parent="SettingsContainer/MusicVolSlider"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -141.0
+offset_top = -71.0
+offset_right = 141.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 25
+text = "Music Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXVolSlider" type="HSlider" parent="SettingsContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = -60.0
+max_value = 10.0
+step = 3.5
+
+[node name="Label" type="Label" parent="SettingsContainer/SFXVolSlider"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.5
+offset_top = -71.0
+offset_right = 128.5
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 25
+text = "SFX Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="SettingsContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_77qai")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5qqms")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iurqw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67eh2")
+text = "Back"
+
+[connection signal="pressed" from="MainContainer/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="MainContainer/RetryButton" to="." method="_on_retry_button_pressed"]
+[connection signal="pressed" from="MainContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MainContainer/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="toggled" from="SettingsContainer/FullscreenButton" to="." method="_on_fullscreen_button_toggled"]
+[connection signal="value_changed" from="SettingsContainer/MainVolSlider" to="." method="_on_main_vol_slider_value_changed"]
+[connection signal="value_changed" from="SettingsContainer/MusicVolSlider" to="." method="_on_music_vol_slider_value_changed"]
+[connection signal="value_changed" from="SettingsContainer/SFXVolSlider" to="." method="_on_sfx_vol_slider_value_changed"]
+[connection signal="pressed" from="SettingsContainer/BackButton" to="." method="_on_resume_button_pressed"]

@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://ca4d5nwceoje5"]
+
+[ext_resource type="Texture2D" uid="uid://cn1ufat4ymvwx" path="res://assets/sprites/world/Office_Platform.png" id="1_44735"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gc28i"]
+size = Vector2(32, 8)
+
+[node name="Platform" type="AnimatableBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 5.125)
+scale = Vector2(1, 1.08333)
+texture = ExtResource("1_44735")
+offset = Vector2(0, -0.24)
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_gc28i")
+one_way_collision = true

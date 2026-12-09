@@ -1,0 +1,79 @@
+[gd_scene load_steps=8 format=3 uid="uid://cixinmcusp5y0"]
+
+[ext_resource type="Script" uid="uid://ccrs784wrtd6e" path="res://scripts/cutscene1.gd" id="1_q3klq"]
+[ext_resource type="Texture2D" uid="uid://brca7ecy86c4f" path="res://assets/cutscenes/cutscene1/SB1.jpeg" id="2_15i2x"]
+[ext_resource type="PackedScene" uid="uid://ijyf2ujl4mb1" path="res://scenes/fade_transition.tscn" id="2_ggyqg"]
+[ext_resource type="Texture2D" uid="uid://dvpmuf3hhlx7s" path="res://assets/cutscenes/cutscene1/SB2.jpeg" id="3_c8wig"]
+[ext_resource type="Texture2D" uid="uid://o88kckfgayib" path="res://assets/cutscenes/cutscene1/SB3.jpeg" id="4_wogi8"]
+[ext_resource type="Texture2D" uid="uid://co33vx16cuwds" path="res://assets/cutscenes/cutscene1/SB4.jpeg" id="5_kq4sx"]
+[ext_resource type="Texture2D" uid="uid://65tne7ko3nyp" path="res://assets/cutscenes/cutscene1/SB5.jpeg" id="6_6nnoy"]
+
+[node name="Cutscene1" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q3klq")
+
+[node name="TextureRect1" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_15i2x")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_c8wig")
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_wogi8")
+
+[node name="TextureRect4" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_kq4sx")
+
+[node name="TextureRect5" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_6nnoy")
+
+[node name="FadeTransition" parent="." instance=ExtResource("2_ggyqg")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="FadeTimer" type="Timer" parent="FadeTransition"]

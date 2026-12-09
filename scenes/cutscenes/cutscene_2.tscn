@@ -1,0 +1,77 @@
+[gd_scene load_steps=8 format=3 uid="uid://bjgkqcto7myjj"]
+
+[ext_resource type="Script" uid="uid://n7phxr82y44x" path="res://scripts/cutscene2.gd" id="1_fy6wy"]
+[ext_resource type="Texture2D" uid="uid://c8gne4fy6uhen" path="res://assets/cutscenes/cutscene2/SB6.jpeg" id="2_1b55c"]
+[ext_resource type="PackedScene" uid="uid://ijyf2ujl4mb1" path="res://scenes/fade_transition.tscn" id="2_ng4r4"]
+[ext_resource type="Texture2D" uid="uid://bere12as32gtj" path="res://assets/cutscenes/cutscene2/SB7.jpeg" id="3_nc2n5"]
+[ext_resource type="Texture2D" uid="uid://c4wpmor2kpci7" path="res://assets/cutscenes/cutscene2/SB8.jpeg" id="4_fe26e"]
+[ext_resource type="Texture2D" uid="uid://cbqr8uyvgb46m" path="res://assets/cutscenes/cutscene2/SB9.jpeg" id="5_nxo32"]
+[ext_resource type="Texture2D" uid="uid://ddmp3qcg1rmro" path="res://assets/cutscenes/cutscene2/SB10.jpeg" id="6_rfxie"]
+
+[node name="Cutscene2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fy6wy")
+
+[node name="TextureRect1" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_1b55c")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_nc2n5")
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_fe26e")
+
+[node name="TextureRect4" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_nxo32")
+
+[node name="TextureRect5" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_rfxie")
+
+[node name="FadeTransition" parent="." instance=ExtResource("2_ng4r4")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="FadeTimer" type="Timer" parent="FadeTransition"]
